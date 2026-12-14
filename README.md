@@ -68,10 +68,6 @@ Discord: Emiinencee
   <img width="70%" src="https://github-readme-stats-fast.vercel.app/api/streak?username=Eminenceeee&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=Eminenceeee&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub profile trophies" />
-</p>
-
 ---
 
 <p align="center">
