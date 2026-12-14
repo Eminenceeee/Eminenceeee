@@ -18,6 +18,16 @@ I also maintain daily-labs, a collection of smaller projects and experiments.
 
 A Minecraft PvP prediction platform built around player matchups, predictions, and Discord integration.
 
+### MC Ladder
+
+A Minecraft PvP ranking platform featuring kit-based leaderboards, player profiles, match history, and tournaments.
+
+Website: https://mcladder.net
+
+### Huffy Bot
+
+A bot built to assist with development tasks and automate parts of the coding workflow.
+
 ### daily-labs
 
 A collection of small projects, experiments, scripts, and useful tools.
