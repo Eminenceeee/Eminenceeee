@@ -1,24 +1,53 @@
 # hey, i'm Eminenceeee 👋
 
-I build things, mostly web projects and stuff around Minecraft.
+<p>
+  I build web projects and Minecraft-related stuff. Currently working on <b>MCPVP.BET</b> and messing around with smaller projects in <b>daily-labs</b>.
+</p>
 
-### what i'm working on
-
-- **MCPVP.BET** — a Minecraft PvP prediction site with Discord integration.
-- **daily-labs** — random tools, experiments, and smaller projects.
-
-### tools i've used
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=8B8BFF&width=520&lines=building+things+and+learning+as+i+go;usually+working+on+something+new; minecraft+%2B+web+development" alt="A short animated intro" />
+</p>
 
 ---
 
-<sub>still figuring things out and building along the way.</sub>
+## 🔨 what i'm working on
+
+- **MCPVP.BET** — a Minecraft PvP prediction platform with a web app and Discord integration.
+- **daily-labs** — small tools, experiments, and random ideas.
+
+## 🧰 tech i've been using
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+---
+
+## 📊 github stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Eminenceeee&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Eminenceeee&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://github-readme-stats-fast.vercel.app/api/streak?username=Eminenceeee&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://github-profile-trophy.vercel.app/?username=Eminenceeee&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
+</p>
+
+---
+
+<p align="center">
+  <i>thanks for checking out my profile :)</i>
+</p>
