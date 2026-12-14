@@ -1,26 +1,28 @@
-# Eminenceeee | Developer & Minecraft Community Builder
+# Eminenceeee
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1000&color=8B9CFF&center=true&vCenter=true&width=600&lines=Building+projects+from+the+ground+up;Web+development+%7C+Minecraft+communities;Always+learning+something+new" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=8B9CFF&center=true&vCenter=true&width=600&lines=Developer;Minecraft+Community+Builder;Always+working+on+something+new" alt="Animated introduction" />
 </p>
 
-## 👋 About Me
+## About
 
-I'm a developer interested in web development, Minecraft, and building online communities. I enjoy taking ideas and turning them into real projects, whether that's a website, a Discord integration, or a tool.
+I'm interested in web development, Minecraft, and building online communities. I enjoy turning ideas into working projects, from websites and Discord integrations to smaller tools.
 
-- 🔭 **Currently working on:** MCPVP.BET
-- 🎮 **Interested in:** Minecraft PvP, community projects, and web development
-- 🧪 **Side project:** daily-labs — a collection of smaller tools and experiments
+Currently working on MCPVP.BET, a Minecraft PvP prediction platform.
 
-## 🚀 Featured Projects
+I also maintain daily-labs, a collection of smaller projects and experiments.
+
+## Projects
 
 ### MCPVP.BET
+
 A Minecraft PvP prediction platform built around player matchups, predictions, and Discord integration.
 
 ### daily-labs
+
 A collection of small projects, experiments, scripts, and useful tools.
 
-## 💻 Technologies & Tools
+## Technologies
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -34,7 +36,7 @@ A collection of small projects, experiments, scripts, and useful tools.
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Eminenceeee&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
@@ -52,5 +54,5 @@ A collection of small projects, experiments, scripts, and useful tools.
 ---
 
 <p align="center">
-  <i>Thanks for visiting my profile!</i>
+  Thanks for visiting my profile.
 </p>
