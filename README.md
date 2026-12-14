@@ -53,24 +53,9 @@
 
 <div align="center">
 
-<a href="https://github.com/Eminenceeee">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Eminenceeee&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<a href="https://gitshine.com/stats/Eminenceeee">
+  <img src="https://gitshine.com/card/Eminenceeee?theme=night" width="95%" alt="GitHub contribution graph, streak, and public repository stats" />
 </a>
-<a href="https://github.com/Eminenceeee">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eminenceeee&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-</a>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Eminenceeee&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Eminenceeee&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Eminenceeee&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" alt="GitHub profile trophies" />
 
 </div>
 
