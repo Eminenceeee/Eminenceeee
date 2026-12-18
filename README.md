@@ -3,7 +3,7 @@
 <div align="center">
   <h1>EMINENCE</h1>
   <p><strong>Developer &amp; Builder</strong></p>
-  <p>Minecraft PvP · Web Apps · Community</p>
+  <p>Minecraft PvP · Web Apps · Community · Security Tools</p>
   <p>Building products, tools, and communities at the intersection of web development and Minecraft.</p>
   <p>
     <a href="https://github.com/Eminenceeee?tab=repositories">EXPLORE MY WORK</a>
@@ -18,7 +18,7 @@
 
 I'm a developer and Minecraft community builder focused on turning ideas into useful products. I work across web applications, Discord integrations, automation, and tools for gaming communities.
 
-Currently building and improving projects in the Minecraft PvP ecosystem.
+Currently building products and tools across the Minecraft PvP and security ecosystems.
 
 ## Featured Projects
 
@@ -28,6 +28,18 @@ Currently building and improving projects in the Minecraft PvP ecosystem.
       <h3><a href="https://github.com/Eminenceeee/mcpvp-bet">MCPVP.BET</a></h3>
       <p>A Minecraft PvP prediction platform centered on player matchups, community events, and Discord integration. Its beta uses free virtual credits only.</p>
       <p><sub>TypeScript · Next.js · PostgreSQL · Prisma · Discord.js</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://pvppractice.net">PvPPractice</a></h3>
+      <p>A Minecraft PvP practice and competitive platform focused on helping players train, compete, and improve.</p>
+      <p><sub>Minecraft · Competitive PvP · Practice</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Eminenceeee/RATScan">RATScan</a></h3>
+      <p>An open-source security tool focused on scanning Minecraft-related files for potential RATs and other malware, with transparency through public source code.</p>
+      <p><sub>Security · Malware Detection · Open Source</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>MC Ladder</h3>
