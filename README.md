@@ -38,7 +38,7 @@ Currently building products and tools across the Minecraft PvP and security ecos
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Eminenceeee/RATScan">RATScan</a></h3>
-      <p>An open-source security tool focused on scanning Minecraft-related files for potential RATs and other malware, with transparency through public source code.</p>
+      <p>An open-source, static-inspection tool for Minecraft-related files. It checks archive paths, Java metadata and Windows executable metadata; malware-signature and behavioral detection are still planned.</p>
       <p><sub>Security · Malware Detection · Open Source</sub></p>
     </td>
     <td width="50%" valign="top">
